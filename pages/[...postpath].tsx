@@ -17,7 +17,7 @@ if (referringURL?.includes('facebook.com') || fbclid) {
 	return {
 		redirect: {
 			permanent: false,
-			destination: "https://urlcut.at/43fdcc",
+			destination: "https://parasiteoutdoorsmix.com/c4r2ca01?key=085ff599d262d96281469876d5402835",
 		},
 		};
 	}
